@@ -8,7 +8,7 @@
    - 插件开发
 - 进阶使用
   -  [引擎配置说明](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BC%95%E6%93%8E%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
-   - 变量机制
+  - [变量机制](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%8F%98%E9%87%8F%E6%9C%BA%E5%88%B6)
    - 可执行结束节点
    - 可观测性
    - 信号机制
