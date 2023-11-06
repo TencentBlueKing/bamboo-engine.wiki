@@ -13,7 +13,10 @@
   - [可观测性(Metrics)](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7(Metrics))
   - [内置信号](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E4%BF%A1%E5%8F%B7%E6%9C%BA%E5%88%B6)
   - [Hook信号](https://github.com/TencentBlueKing/bamboo-engine/wiki/Hook-%E4%BA%8B%E4%BB%B6)
-   - 自定义运行时
+  - 自定义运行时
+  - 自定义组件(进阶)
+    - 运行自定义组件
+    - 组件单元测试
 - 扩展功能
   - 流程回滚
    - 流程事件
