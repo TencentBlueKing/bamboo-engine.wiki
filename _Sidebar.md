@@ -1,6 +1,6 @@
 
 - [bamboo-engine 介绍](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-- 快速开始
+- [快速开始](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
   - 核心概念
    - 流程编排
    - API 说明
