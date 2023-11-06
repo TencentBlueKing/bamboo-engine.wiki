@@ -1,7 +1,7 @@
 
 - [bamboo-engine 介绍](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 - [快速开始](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-  - 核心概念
+  - [核心概念](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5)
    - 流程编排
    - API 说明
    - pipeline_tree 协议说明
