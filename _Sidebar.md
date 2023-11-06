@@ -7,7 +7,7 @@
   - [pipeline_tree 结构说明](https://github.com/TencentBlueKing/bamboo-engine/wiki/pipeline_tree-%E5%8D%8F%E8%AE%AE%E8%AF%B4%E6%98%8E)
    - 插件开发
 - 进阶使用
-  -  引擎配置说明
+  -  [引擎配置说明](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BC%95%E6%93%8E%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
    - 变量机制
    - 可执行结束节点
    - 可观测性
