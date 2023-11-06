@@ -16,7 +16,7 @@
   - 自定义运行时
   - [自定义组件(进阶)](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BB%84%E4%BB%B6)
     - [运行自定义组件](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E6%89%A7%E8%A1%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BB%84%E4%BB%B6)
-    - 组件单元测试
+    - [组件单元测试](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E7%BB%84%E4%BB%B6%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95)
 - 扩展功能
   - 流程回滚
    - 流程事件
