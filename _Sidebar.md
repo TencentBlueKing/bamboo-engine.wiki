@@ -22,7 +22,7 @@
    - 流程事件
    - [修改某个节点的输出](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E4%BF%AE%E6%94%B9%E6%9F%90%E4%B8%AA%E8%8A%82%E7%82%B9%E7%9A%84%E8%BE%93%E5%87%BA)
    - 流程从指定位置开始运行
-   - 节点超时控制
+   - [节点超时控制](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%E6%8E%A7%E5%88%B6)
    - [管理端](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BC%95%E6%93%8E%E7%AE%A1%E7%90%86%E7%AB%AF)
 - 官方示例
   - 插件
