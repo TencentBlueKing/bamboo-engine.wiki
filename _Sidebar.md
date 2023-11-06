@@ -12,7 +12,7 @@
   - [自定义可执行节点](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%BB%93%E6%9D%9F%E8%8A%82%E7%82%B9)
   - [可观测性(Metrics)](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7(Metrics))
   - [内置信号](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E4%BF%A1%E5%8F%B7%E6%9C%BA%E5%88%B6)
-  - [Hook信号]
+  - [Hook信号](https://github.com/TencentBlueKing/bamboo-engine/wiki/Hook-%E4%BA%8B%E4%BB%B6)
    - 自定义运行时
 - 扩展功能
   - 流程回滚
