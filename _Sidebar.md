@@ -14,7 +14,7 @@
   - [内置信号](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E4%BF%A1%E5%8F%B7%E6%9C%BA%E5%88%B6)
   - [Hook信号](https://github.com/TencentBlueKing/bamboo-engine/wiki/Hook-%E4%BA%8B%E4%BB%B6)
   - 自定义运行时
-  - 自定义组件(进阶)
+  - [自定义组件(进阶)](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BB%84%E4%BB%B6)
     - 运行自定义组件
     - 组件单元测试
 - 扩展功能
