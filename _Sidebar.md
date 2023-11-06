@@ -9,7 +9,7 @@
 - 进阶使用
   -  [引擎配置说明](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BC%95%E6%93%8E%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
   - [变量机制](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%8F%98%E9%87%8F%E6%9C%BA%E5%88%B6)
-  [自定义可执行节点](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%BB%93%E6%9D%9F%E8%8A%82%E7%82%B9)
+  - [自定义可执行节点](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%BB%93%E6%9D%9F%E8%8A%82%E7%82%B9)
    - 可观测性
    - 信号机制
    - 自定义运行时
