@@ -22,7 +22,7 @@
    - 流程事件
    - mock
    - 超时控制
-   - 管理端
+   - [管理端](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BC%95%E6%93%8E%E7%AE%A1%E7%90%86%E7%AB%AF)
 - 官方示例
   - 插件
    - 变量
