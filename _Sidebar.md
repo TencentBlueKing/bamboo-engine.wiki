@@ -1,7 +1,5 @@
 
 - [bamboo-engine 介绍](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-- 架构设计
-- 性能测试
 - 快速开始
   - 核心概念
    - 流程编排
