@@ -4,7 +4,7 @@
   - [核心概念](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5)
   - [流程编排](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E6%B5%81%E7%A8%8B%E7%BC%96%E6%8E%92)
   - [API 说明](https://github.com/TencentBlueKing/bamboo-engine/wiki/API-%E8%AF%B4%E6%98%8E)
-   - pipeline_tree 协议说明
+  - [pipeline_tree 结构说明](https://github.com/TencentBlueKing/bamboo-engine/wiki/pipeline_tree-%E5%8D%8F%E8%AE%AE%E8%AF%B4%E6%98%8E)
    - 插件开发
 - 进阶使用
   -  引擎配置说明
