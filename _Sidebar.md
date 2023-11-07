@@ -25,6 +25,9 @@
    - 流程从指定位置开始运行
    - [节点超时控制](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%E6%8E%A7%E5%88%B6)
    - [管理端](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%BC%95%E6%93%8E%E7%AE%A1%E7%90%86%E7%AB%AF)
+   - 数据统计
+   - 周期/计划任务
+   - 节点日志
 - 官方示例
   - 插件
    - 变量
