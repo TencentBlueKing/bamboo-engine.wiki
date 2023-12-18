@@ -18,7 +18,7 @@
   - [自定义组件(进阶)](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BB%84%E4%BB%B6)
     - [运行自定义组件](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E6%89%A7%E8%A1%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BB%84%E4%BB%B6)
     - [组件单元测试](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E7%BB%84%E4%BB%B6%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95)
-    - [声明组件的默认版本]https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%A3%B0%E6%98%8E%E6%8F%92%E4%BB%B6%E4%B8%BA%E8%AF%A5%E6%8F%92%E4%BB%B6%E7%9A%84%E9%BB%98%E8%AE%A4%E7%89%88%E6%9C%AC
+    - [声明组件的默认版本](https://github.com/TencentBlueKing/bamboo-engine/wiki/%E5%A3%B0%E6%98%8E%E6%8F%92%E4%BB%B6%E4%B8%BA%E8%AF%A5%E6%8F%92%E4%BB%B6%E7%9A%84%E9%BB%98%E8%AE%A4%E7%89%88%E6%9C%AC)
 - 扩展功能
   - 流程回滚
    - 流程事件
